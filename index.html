@@ -7,6 +7,53 @@
     <title>commentaire tp</title>
     <link rel="stylesheet" href="style.css">
 </head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    body{
+        background: #f4f6f9;
+        padding: 40px;
+        margin-left: 30px;
+    }
+    .container{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        margin-right: 520px;
+    }
+    .comment p{
+        margin-left: 300px;
+    }
+    select{
+        padding: 0.4rem 0.8rem;
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        color: var(--text);
+        margin-left: 300px;
+    }
+    form button{
+        background: #rgba(0,128,0);
+        color: beige;
+        margin-left: -380px;
+        padding: 10px;
+    }
+    form input{
+        display: flex;
+        flex-direction: column;
+    }
+    button{
+        padding: 12px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: .3s;
+    }
+    button ,textarea{
+        text-align: left;
+    }
+</style>
 <body>
     <main class="containers">
     <header class="comments-header">
@@ -43,8 +90,8 @@
         ce que tous les champs sont remplis; ajouter un 
         nouveau commentaire au sein de la liste"></textarea><br>
         </div>
-        <button type="submit">Envoyer</button>
     </form>
+        <button type="submit">Envoyer</button>
     <div id="commentsList"></div>
     <script src="script.js"></script>
     
