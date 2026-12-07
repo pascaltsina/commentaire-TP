@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>commentaire</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="comments-header">
+        <h2>MARK EDWARD</h2>
+        <p>lorem</p>
+        <select id="sort-select" aria-label="Trier les commentaires">
+            <option value="newest">Plus récents</option>
+            <option value="oldest">Plus anciens</option>
+            <option value="popular">plus populaires</option>
+        </select>
+    </header>
+    <form id="comment-form">
+<div class="class"></div>
+<h3>Ecrire un commentaire(<span id="comment-count">0)</span></h3>
+<main class="container">
+    <div class="first">
+        <label for="first name">Prenom</label><br>
+        <input type="text" id="firstname" placeholder="Pascal"><br>
+    </div>
+<div class="last">
+    <label for="lastname">Nom</label><br>
+    <input type="text" id="lastname" placeholder="TSINA">
+</div>
+</div>
+<div class="comment">
+    <label for="firstname">commentaire</label><br>
+    <p>Max 500 caractères</p>
+    <textarea id="Message" name="Message" cols="60" rows="10" placeholder="mes commentaires"></textarea><br>
+</div>
+    </main>
+    <button type="submit">Envoyer</button>
+</form>
+<div id="comments"></div> 
+<script type="text/javascript" src="script.js"></script>
+</body>
+</html>
+
+
