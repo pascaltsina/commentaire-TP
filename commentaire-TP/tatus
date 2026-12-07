@@ -1,0 +1,25 @@
+[33mcommit bb991d536559c14fe37d48c3d355e123486c6edd[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: TSINA pascal <pascaltsina76@gmail.com>
+Date:   Mon Nov 30 22:32:28 2026 +0100
+
+    Create settings.json
+
+[33mcommit 1573ffc30c4f16c6db1da8f34d7eb12ef7d90c7c[m
+Author: pascaltsina <pascaltsina76@gmail.com>
+Date:   Fri Nov 27 23:24:55 2026 +0100
+
+    Create initial styles for form and layout
+    
+    Added styles for form elements, buttons, and layout.
+
+[33mcommit 509958f10649047fcc61d31eca5586e0323e5e92[m
+Author: pascaltsina <pascaltsina76@gmail.com>
+Date:   Fri Nov 27 23:22:25 2026 +0100
+
+    Add initial HTML structure for comments section
+
+[33mcommit 6a7d1288ff003f891c073a5aba5becd2d6476c4f[m
+Author: pascaltsina <pascaltsina76@gmail.com>
+Date:   Mon Nov 23 14:25:54 2026 +0100
+
+    Initial commit
